@@ -1,0 +1,10 @@
+{
+  "name": "adamson-farms-sleigh-rides",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node scripts/test.mjs"
+  }
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adamson Farms Sleigh Rides | Book a Horse-Drawn Sleigh Ride</title>
+  <meta name="description" content="Horse-drawn sleigh rides at Adamson Farms. One hour on the trail with hot chocolate, coffee and cookies, then endless time by the fire. $350 per sleigh. Book online.">
+  <meta property="og:title" content="Adamson Farms Sleigh Rides">
+  <meta property="og:description" content="Relax, unwind, make memories. A one-hour horse-drawn sleigh ride with hot chocolate, cookies and time by the fire.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1a1410">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 100'%3E%3Cpath fill='%23243a2c' d='M20 0 34 38h-7l11 28h-9l11 26H23v8h-6v-8H0l11-26H2l11-28H6z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Great+Vibes&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#book">Skip to booking</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top">
+      <svg aria-hidden="true" viewBox="0 0 40 100"><use href="#pine"/></svg>
+      <span data-biz="name">Adamson Farms</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#ride">The ride</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Contact</a>
+      <a class="btn btn-small" href="#book">Book now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#111a28"/>
+          <stop offset=".42" stop-color="#2d3b55"/>
+          <stop offset=".7" stop-color="#9a5d55"/>
+          <stop offset=".86" stop-color="#e0915a"/>
+          <stop offset="1" stop-color="#f6c27a"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#ffd98f" stop-opacity=".75"/>
+          <stop offset="1" stop-color="#ffb35c" stop-opacity="0"/>
+        </radialGradient>
+        <symbol id="pine" viewBox="0 0 40 100"><path d="M20 0 34 38h-7l11 28h-9l11 26H23v8h-6v-8H0l11-26H2l11-28H6z"/></symbol>
+      </defs>
+      <rect width="1440" height="640" fill="url(#sky)"/>
+      <circle cx="1040" cy="430" r="260" fill="url(#glow)"/>
+      <circle cx="1040" cy="430" r="44" fill="#ffe3a8"/>
+      <path d="M0 430c160-60 300-80 460-50s260 40 420-10 360-70 560 0v270H0z" fill="#5b4a57"/>
+      <g fill="#3a3140">
+        <use href="#pine" x="90" y="352" width="34" height="85"/>
+        <use href="#pine" x="120" y="335" width="40" height="100"/>
+        <use href="#pine" x="158" y="360" width="30" height="75"/>
+        <use href="#pine" x="610" y="380" width="30" height="75"/>
+        <use href="#pine" x="640" y="364" width="36" height="90"/>
+        <use href="#pine" x="1260" y="352" width="38" height="95"/>
+        <use href="#pine" x="1296" y="370" width="30" height="75"/>
+      </g>
+      <path d="M0 500c220-50 420-40 640-5s420 30 560-10 180-30 240-25v180H0z" fill="#f1ddd0"/>
+      <g fill="#1d2a22">
+        <use href="#pine" x="-10" y="380" width="70" height="175"/>
+        <use href="#pine" x="45" y="420" width="54" height="135"/>
+        <use href="#pine" x="1180" y="400" width="64" height="160"/>
+        <use href="#pine" x="1236" y="370" width="80" height="200"/>
+        <use href="#pine" x="1310" y="420" width="56" height="140"/>
+        <use href="#pine" x="1360" y="395" width="72" height="180"/>
+      </g>
+      <path d="M0 570c260-30 520-20 760 0s480 15 680-5v75H0z" fill="#f7f1e8"/>
+      <path d="M380 560c120-20 300-24 420-8" stroke="#dcc9bb" stroke-width="3" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+    </svg>
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <div class="hero-copy">
+      <h1>
+        <span class="script" data-biz="name">Adamson Farms</span>
+        <span class="caps">Sleigh Rides</span>
+      </h1>
+      <p class="tagline">Relax <span>•</span> Unwind <span>•</span> Make Memories</p>
+      <p class="lede">A full hour behind our draft horses through the snowy fields and pines, with hot chocolate, coffee and cookies, then stay by the fire as long as you like.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#book">Book your ride</a>
+        <a class="btn btn-ghost" data-biz="phone" data-href="tel" data-prefix="Call " href="tel:2508770570">Call 250-877-0570</a>
+      </div>
+    </div>
+  </section>
+  <div class="plaid" aria-hidden="true"></div>
+
+  <section class="intro wrap">
+    <div class="feature">
+      <h3>A full hour on the trail</h3>
+      <p>Glide through snowy fields and pine woods with the sleigh to yourselves, tucked under warm plaid blankets.</p>
+    </div>
+    <div class="feature">
+      <h3>Hot chocolate, coffee &amp; cookies</h3>
+      <p>Warm drinks and cookies are included with every ride, so there's nothing extra to buy.</p>
+    </div>
+    <div class="feature">
+      <h3>Endless time by the fire</h3>
+      <p>After your ride, pull up a chair at the fire pit and stay as long as you like.</p>
+    </div>
+  </section>
+
+  <section class="rides" id="ride">
+    <!-- When the client's photos arrive: remove "no-photo" and add
+         <figure class="ride-photo"><img src="/images/…" alt="…" width="…" height="…"></figure>
+         as the first child of this div. -->
+    <div class="wrap ride-layout no-photo">
+      <div>
+        <p class="eyebrow">The ride</p>
+        <h2>Two horses, one sleigh, your whole group</h2>
+        <div class="ride-cards" id="ride-cards">
+          <noscript><p>Please turn on JavaScript to book online, or call us to book.</p></noscript>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book wrap" id="book">
+    <p class="eyebrow">Reservations</p>
+    <h2>Book your sleigh ride</h2>
+    <p class="section-lede">Pick a day and time, tell us who's coming, and you're booked. Prefer the phone? Call <a data-biz="phone" data-href="tel" href="tel:2508770570">250-877-0570</a>.</p>
+
+    <form class="booking" id="booking-form" novalidate>
+      <div class="steps">
+        <fieldset class="step" id="ride-step">
+          <legend><span class="num">1</span> Ride</legend>
+          <div class="ride-options" id="ride-options"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">2</span> Date</legend>
+          <div class="calendar" id="calendar">
+            <div class="cal-head">
+              <button type="button" class="cal-nav" data-dir="-1" aria-label="Previous month">‹</button>
+              <h3 class="cal-title" aria-live="polite"></h3>
+              <button type="button" class="cal-nav" data-dir="1" aria-label="Next month">›</button>
+            </div>
+            <div class="cal-grid cal-days" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+            <div class="cal-grid cal-dates" role="group" aria-label="Dates"></div>
+            <p class="cal-note" id="cal-note"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">3</span> Time</legend>
+          <div class="times" id="times"><p class="muted">Pick a date to see open times.</p></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">4</span> Your details</legend>
+          <div class="fields">
+            <label>Guests
+              <select name="guests" id="guests" required></select>
+            </label>
+            <label>Full name
+              <input name="name" autocomplete="name" maxlength="80" required>
+            </label>
+            <label>Email
+              <input name="email" type="email" autocomplete="email" maxlength="120" required>
+            </label>
+            <label>Phone
+              <input name="phone" type="tel" autocomplete="tel" maxlength="30" required>
+            </label>
+            <label class="wide">Anything we should know? <span class="muted">(optional)</span>
+              <textarea name="notes" rows="3" maxlength="500" placeholder="Celebrating something, little ones, mobility needs…"></textarea>
+            </label>
+            <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="summary" aria-labelledby="summary-title">
+        <h3 id="summary-title">Your ride</h3>
+        <dl>
+          <div><dt>Ride</dt><dd id="sum-ride">–</dd></div>
+          <div><dt>Date</dt><dd id="sum-date">–</dd></div>
+          <div><dt>Time</dt><dd id="sum-time">–</dd></div>
+          <div><dt>Guests</dt><dd id="sum-guests">–</dd></div>
+          <div class="total"><dt>Price</dt><dd id="sum-price">–</dd></div>
+        </dl>
+        <p class="pay-note" data-biz="payment">Payment is taken when you arrive.</p>
+        <p class="form-error" id="form-error" role="alert"></p>
+        <button class="btn btn-block" type="submit" id="submit">Book my ride</button>
+      </aside>
+    </form>
+
+    <div class="done" id="booking-done" hidden tabindex="-1">
+      <svg aria-hidden="true" viewBox="0 0 40 100"><use href="#pine"/></svg>
+      <h3>You're booked!</h3>
+      <p id="done-text"></p>
+      <p class="ref">Booking reference <strong id="done-ref"></strong></p>
+      <p class="muted" id="done-email"></p>
+      <button class="btn btn-ghost-dark" type="button" id="book-another">Book another ride</button>
+    </div>
+  </section>
+
+  <section class="faq wrap" id="faq">
+    <p class="eyebrow">Good to know</p>
+    <h2>Questions</h2>
+    <details>
+      <summary>What's included for $350?</summary>
+      <p>A private one-hour sleigh ride for your group, warm blankets, hot chocolate, coffee and cookies, and as much time by the fire as you'd like afterwards.</p>
+    </details>
+    <details>
+      <summary>How long can we stay by the fire?</summary>
+      <p>As long as you like. The fire is yours to enjoy after your ride, so bring the marshmallow sticks and settle in.</p>
+    </details>
+    <details>
+      <summary>What happens in bad weather or if there isn't enough snow?</summary>
+      <p>Light snow makes for the best rides! If conditions aren't safe for the horses, we'll call you before your ride to reschedule.</p>
+    </details>
+    <details>
+      <summary>What should we wear?</summary>
+      <p>Dress for being outside: warm coat, hat, gloves and waterproof boots. We have blankets for everyone in the sleigh.</p>
+    </details>
+    <details>
+      <summary>Can I change or cancel my booking?</summary>
+      <p>Of course. Please call us at least 24 hours before your ride and we'll move or cancel it.</p>
+    </details>
+    <details>
+      <summary>Are children welcome?</summary>
+      <p>Absolutely, all ages are welcome. Please leave dogs at home, as they can unsettle the horses.</p>
+    </details>
+  </section>
+
+  <div class="plaid" aria-hidden="true"></div>
+  <footer class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="eyebrow">Book now</p>
+        <h2><span class="script" data-biz="name">Adamson Farms</span></h2>
+        <p data-biz="address" hidden></p>
+        <p class="muted">Rides run <span id="open-days">every day</span>, <span id="season-range">late November to February</span>. Please arrive 15 minutes before your ride.</p>
+      </div>
+      <div class="contact">
+        <a class="big-phone" data-biz="phone" data-href="tel" href="tel:2508770570">250-877-0570</a>
+        <a data-biz="email" data-href="mailto" href="#" hidden></a>
+        <a class="btn" href="#book">Book online</a>
+      </div>
+    </div>
+    <p class="fine wrap">© <span id="year">2026</span> <span data-biz="name">Adamson Farms</span> Sleigh Rides</p>
+  </footer>
+</body>
+</html>

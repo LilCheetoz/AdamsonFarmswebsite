@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Bookings | Adamson Farms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/admin.js"></script>
+</head>
+<body>
+  <main class="admin">
+    <section class="panel login" id="login" hidden>
+      <h1>Bookings</h1>
+      <form id="login-form">
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <p class="form-error" id="login-error" role="alert" style="color: var(--berry)"></p>
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+    </section>
+
+    <div id="app" hidden>
+      <div class="admin-head">
+        <h1>Upcoming bookings</h1>
+        <div>
+          <button class="btn btn-small btn-ghost-dark" type="button" id="refresh">Refresh</button>
+          <button class="link-btn" type="button" id="logout">Sign out</button>
+        </div>
+      </div>
+
+      <section class="panel">
+        <h2 style="font-size:1.25rem;color:var(--pine)">Close a day</h2>
+        <p class="muted">Bad weather, a private event, or a day off? Close it so nobody can book it online. Existing bookings on that day are kept, so call those guests.</p>
+        <form class="block-form" id="block-form">
+          <input type="date" id="block-date" required>
+          <button class="btn btn-small" type="submit">Close this day</button>
+        </form>
+        <div class="chips" id="blocked"></div>
+      </section>
+
+      <p class="form-error" id="app-error" role="alert" style="color: var(--berry)"></p>
+      <div id="days"></div>
+    </div>
+  </main>
+</body>
+</html>

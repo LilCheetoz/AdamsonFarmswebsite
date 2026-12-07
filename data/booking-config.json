@@ -1,0 +1,33 @@
+{
+  "business": {
+    "name": "Adamson Farms",
+    "phone": "250-877-0570",
+    "email": "",
+    "address": "",
+    "timeZone": "America/Vancouver",
+    "payment": "Payment is taken when you arrive."
+  },
+  "season": { "start": "2026-11-27", "end": "2027-02-28" },
+  "openDays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "closedDates": ["2026-12-25"],
+  "times": ["10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:00"],
+  "sleighs": 1,
+  "minNoticeHours": 2,
+  "rides": [
+    {
+      "id": "sleigh",
+      "name": "1-Hour Sleigh Ride",
+      "duration": "1 hour",
+      "price": 350,
+      "priceUnit": "per sleigh",
+      "maxGuests": 6,
+      "description": "An hour behind our draft horses through the snowy fields and pines, tucked under plaid blankets, with the whole sleigh to your group.",
+      "includes": [
+        "A private sleigh for your group",
+        "Hot chocolate, coffee & cookies",
+        "Warm plaid blankets",
+        "Endless time by the fire after your ride"
+      ]
+    }
+  ]
+}
